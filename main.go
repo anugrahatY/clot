@@ -180,7 +180,8 @@ func (m model) View() tea.View {
 		Bold(true).
 		Foreground(lipgloss.Color("#FAFAFA")).
 		Background(lipgloss.Color("#7D56F4")).
-		Align(lipgloss.Center)
+		Align(lipgloss.Center).
+		Padding(0,10)
 
 	title := style.Render("Welcome to Clot")
 	view := ""
